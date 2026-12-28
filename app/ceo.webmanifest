@@ -1,14 +1,14 @@
 {
   "id": "ceo.html",
-  "name": "Panel de CEO",
-  "short_name": "Panel CEO",
+  "name": "Augenic",
+  "short_name": "Augenic",
   "description": "El panel de la empresa: cuentas, planes, pagos y servidores.",
   "lang": "es",
   "start_url": "ceo.html",
   "scope": "ceo.html",
   "display": "standalone",
-  "background_color": "#111111",
-  "theme_color": "#111111",
+  "background_color": "#0A0908",
+  "theme_color": "#0A0908",
   "icons": [
     { "src": "ceo-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "ceo-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
