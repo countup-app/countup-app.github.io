@@ -1,6 +1,11 @@
 <!doctype html>
 <html lang="es">
   <head>
+    <script>
+      // El panel ahora es Augenic (28 dic 2026): en el navegador se va a la dirección nueva. La app de Android del panel
+      // (PanelCEO) sigue aquí hasta que se compile de nuevo apuntando a augenic.github.io.
+      if (!/PanelCEO\//.test(navigator.userAgent)) location.replace('https://augenic.github.io/' + location.hash)
+    </script>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="./ceo-favicon.png" />
     <link rel="manifest" href="./ceo.webmanifest" />
